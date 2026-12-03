@@ -29,18 +29,32 @@ void gcd_triple() {
     (void)g;
 }
 
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int frost_signal();
-extern "C" void frost_orbit();
-extern "C" void verdant_cove();
-extern "C" void golden_willow();
+extern "C" void brisk_lantern();
+extern "C" void calm_boulder();
 
 int main() {
     small_factorial();
     mod_cycle();
     factorial_sum();
     gcd_triple();
-    frost_orbit();
-    verdant_cove();
-    golden_willow();
+    leading_zeros();
+    binomial_small();
+    brisk_lantern();
+    calm_boulder();
     return frost_signal();
 }
