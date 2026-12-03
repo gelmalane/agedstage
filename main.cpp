@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void small_factorial() {
     int result = 1;
     for (int i = 1; i <= 6; ++i) result *= i;
@@ -20,29 +13,16 @@ void mod_cycle() {
     (void)acc;
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 extern "C" int frost_signal();
-extern void serene_lantern();
-extern void amber_grove();
-extern void quiet_cove();
-extern void radiant_ripple();
+extern "C" void calm_boulder();
+extern "C" void misty_cove();
+extern "C" void ivory_haven();
 
 int main() {
-    factorial_sum();
     small_factorial();
     mod_cycle();
-    gcd_triple();
-    serene_lantern();
-    amber_grove();
-    quiet_cove();
-    radiant_ripple();
+    calm_boulder();
+    misty_cove();
+    ivory_haven();
     return frost_signal();
 }
